@@ -1,0 +1,70 @@
+{
+  "indexed": 333,
+  "modules": [
+    "csv",
+    "pathlib",
+    "json",
+    "re",
+    "datetime",
+    "sqlite3",
+    "hashlib",
+    "logging"
+  ],
+  "answerable": 12,
+  "unanswerable": 6,
+  "unanswerable_abstentions": 4,
+  "results": {
+    "jaccard": {
+      "mrr": 0.18955104102425382,
+      "recall_at_1": 0.08333333333333333,
+      "recall_at_3": 0.25
+    },
+    "hybrid": {
+      "mrr": 0.6038165266106442,
+      "recall_at_1": 0.4166666666666667,
+      "recall_at_3": 0.75
+    }
+  },
+  "sources": {
+    "csv.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/csv.rst",
+      "sha256": "855994acbf3d91832e7e9206ef1d37f5dbaa8e7a2a30237e737e58071098dd8b",
+      "bytes": 22671
+    },
+    "pathlib.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/pathlib.rst",
+      "sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c",
+      "bytes": 61084
+    },
+    "json.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/json.rst",
+      "sha256": "6533f6d5be67f903194ba4b92335d079552edb69c4c8fd45d6215de60358dd8e",
+      "bytes": 29219
+    },
+    "re.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/re.rst",
+      "sha256": "b078d803d7c50ffde3013c3adf8eb59935cfa71b2a80e08db08f0dd81bfd31d1",
+      "bytes": 77425
+    },
+    "datetime.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/datetime.rst",
+      "sha256": "103a22b937ed58f7014520da483b0910bbb735edded65a1926e17704b4e7fb4a",
+      "bytes": 110032
+    },
+    "sqlite3.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/sqlite3.rst",
+      "sha256": "47ad881a6484d4eb0dd1cc8231f68675edbfe4d31c65596221113c3bc1060520",
+      "bytes": 94027
+    },
+    "hashlib.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/hashlib.rst",
+      "sha256": "f0def26afca689ae4c4999687dd5f1d5f462ade87a131528529b75220bea2404",
+      "bytes": 31074
+    },
+    "logging.rst": {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Doc/library/logging.rst",
+      "sha256": "98ddcad24e955f94b18c06a5970a8efa27a87f9caf8c84b61e87ae7b9256523a",
+      "bytes": 72826
+    }
+  }
+}
